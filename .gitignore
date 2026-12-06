@@ -1,0 +1,18 @@
+# Build outputs and binaries
+build/
+out/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+
+# Local input video and reference materials
+local/
+
+# IDE and Python caches
+.vs/
+.vscode/
+__pycache__/
+*.pyc
+.venv/

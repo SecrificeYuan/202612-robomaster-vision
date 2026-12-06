@@ -1,0 +1,88 @@
+{
+  "schema_validation": "ALL PASSED",
+  "filter_test": {
+    "mae_0_99_raw": 0.013497952399999989,
+    "mae_0_99_filtered": 0.009801015499999987,
+    "mae_300_399_raw": 0.013497952399999989,
+    "mae_300_399_filtered": 0.009723461199999983,
+    "outlier_150_raw": 0.3999999999999999,
+    "outlier_150_filtered": 0.013366599999999895,
+    "step_settled_n": 210,
+    "step_delay_s": 0.1,
+    "plot": "outputs/plots/filter_test_comparison.png"
+  },
+  "video": {
+    "total_decoded_frames": 4210,
+    "valid_frames": 3354,
+    "valid_ratio": 0.7966745843230404,
+    "locked_phase_sign": 1,
+    "model_residual_median_m": 0.05833354473378369,
+    "model_residual_obs_count": 3354,
+    "handover_pair": {
+      "frame_a": 2198,
+      "frame_b": 2199,
+      "dt_s": 0.00833349000000183,
+      "detail": [
+        {
+          "frame_id": 2198,
+          "time_s": 18.31701347,
+          "state_status": "valid",
+          "segment_id": "0",
+          "primary_plate_id": "minus",
+          "used_plates": [
+            "minus"
+          ],
+          "theta_rad": -44.62401618,
+          "omega_rad_s": -2.53534849
+        },
+        {
+          "frame_id": 2199,
+          "time_s": 18.32534696,
+          "state_status": "valid",
+          "segment_id": "0",
+          "primary_plate_id": "middle",
+          "used_plates": [
+            "middle"
+          ],
+          "theta_rad": -44.64366027,
+          "omega_rad_s": -2.53525754
+        }
+      ]
+    },
+    "projection_frame": {
+      "frame_id": 2199,
+      "projections": [
+        {
+          "plate_id": "middle",
+          "proj_u": 767.9240615768864,
+          "proj_v": 713.4035213788279,
+          "det_center_u": 781.7678,
+          "det_center_v": 709.816
+        }
+      ],
+      "plot": "outputs/plots/handover_projection_frame.png"
+    },
+    "masked_recovery": {
+      "pre_mask_last_valid_frame": 1192,
+      "pre_mask_segment_id": "0",
+      "normal_first_valid_ge_1260": 1260,
+      "masked_first_valid_ge_1260": 1260,
+      "recovery_delay_s": 0.0,
+      "same_segment_id": true,
+      "comparison_csv": "outputs/masked_comparison_1080_1379.csv",
+      "plot": "outputs/plots/masked_recovery.png"
+    },
+    "distance_jump_sample": {
+      "plate_id": "middle",
+      "frame_prev": 2279,
+      "frame_curr": 2280,
+      "raw_prev_m": 2.898377,
+      "raw_curr_m": 3.260361,
+      "flt_prev_m": 2.960656,
+      "flt_curr_m": 2.974822,
+      "jump_m": 0.3619840000000001
+    },
+    "handover_plot": "outputs/plots/handover_curves.png",
+    "distance_plot": "outputs/plots/plate_distance_filtering.png"
+  }
+}
